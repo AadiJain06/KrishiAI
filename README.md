@@ -8,7 +8,6 @@
 ## Features
 
 - **Soil Fertility Analysis**: Utilizes machine learning models to assess soil fertility based on input parameters.
-- **Crop Recommendation**: Suggests suitable crops for cultivation based on soil characteristics.
 - **Data Visualization**: Provides visual insights into soil data for better understanding.
 
 ---
